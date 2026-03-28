@@ -1,0 +1,24 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+env/
+ENV/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.pbix
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.zip
+Fruad Detection/creditcard.csv
